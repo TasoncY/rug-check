@@ -2,7 +2,7 @@
 
 Read-only risk scoring for any Solana token mint. Paste a contract address, get a 0–100 risk score in ~5 seconds — from free public data (Solana RPC, DexScreener, RugCheck.xyz).
 
-**Live service: https://rug.tasonc.de5.net/**
+**Live service: https://rug.1899981.xyz/** (also live: https://rug.tasonc.de5.net/)
 
 ## What it checks
 
